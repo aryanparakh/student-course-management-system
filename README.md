@@ -116,25 +116,6 @@ Run tests with:
 mvn test
 ```
 
-## What to Include in the PDF Report
 
-Use these sections in your submission PDF:
 
-1. Introduction
-2. Entity relationship design
-3. JPA annotations and table structure
-4. Create operation implementation
-5. Read operation implementation
-6. Update operation implementation
-7. Custom inner join query
-8. Exception handling
-9. Testing approach
-10. Challenges faced and solutions
-11. Screenshots of the working pages
-12. GitHub repository URL
 
-## Suggested GitHub Repository Name
-
-`student-course-management-system`
-
-After pushing this project, add your GitHub URL here in the PDF and README if needed.
